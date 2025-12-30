@@ -1,0 +1,11 @@
+
+/bin/
+/pkg/
+*.exe
+*.test
+*.out
+
+.DS_Store
+
+.vscode/
+.idea/
